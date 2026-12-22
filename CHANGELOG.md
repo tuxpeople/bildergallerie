@@ -1,5 +1,22 @@
 # Changelog
 
+## [2.0.4](https://github.com/tuxpeople/bildergallerie/compare/v2.0.3...v2.0.4) (2026-12-22)
+
+
+### Dependencies
+
+* update image cgr.dev/chainguard/python to 0461311 ([#74](https://github.com/tuxpeople/bildergallerie/issues/74)) ([9ff6428](https://github.com/tuxpeople/bildergallerie/commit/9ff6428295679fbb3b2d5fdabcc8b7f4f508b9fe))
+* update image cgr.dev/chainguard/python to 1b04591 ([#76](https://github.com/tuxpeople/bildergallerie/issues/76)) ([6198f98](https://github.com/tuxpeople/bildergallerie/commit/6198f987bd08d3df4bcca17a2287e2fdb0f9bccf))
+* update image cgr.dev/chainguard/python to 30371a2 ([#80](https://github.com/tuxpeople/bildergallerie/issues/80)) ([b108ae9](https://github.com/tuxpeople/bildergallerie/commit/b108ae9f0d3d04e9792852e60aaec531d66bf614))
+* update image cgr.dev/chainguard/python to 31e048d ([#77](https://github.com/tuxpeople/bildergallerie/issues/77)) ([e460ff6](https://github.com/tuxpeople/bildergallerie/commit/e460ff693d039fe8314e1d0ee211af0af3675748))
+* update image cgr.dev/chainguard/python to 7850ae5 ([#83](https://github.com/tuxpeople/bildergallerie/issues/83)) ([a46ffdc](https://github.com/tuxpeople/bildergallerie/commit/a46ffdcdc1713d5f863b07a9fc7b3fcc7ea506f6))
+* update image cgr.dev/chainguard/python to 7eb1dd3 ([#84](https://github.com/tuxpeople/bildergallerie/issues/84)) ([609dc12](https://github.com/tuxpeople/bildergallerie/commit/609dc1257ae9e5ea3de787b522fb723705535a03))
+* update image cgr.dev/chainguard/python to 9f3eeab ([#79](https://github.com/tuxpeople/bildergallerie/issues/79)) ([a6e1d36](https://github.com/tuxpeople/bildergallerie/commit/a6e1d360a6fe9fbc4effd4e568985ee17c0f72e8))
+* update image cgr.dev/chainguard/python to b91f343 ([#81](https://github.com/tuxpeople/bildergallerie/issues/81)) ([e0d251b](https://github.com/tuxpeople/bildergallerie/commit/e0d251ba99b8255ee5483ca460455b3ca57938e3))
+* update image cgr.dev/chainguard/python to d8ff1d4 ([#73](https://github.com/tuxpeople/bildergallerie/issues/73)) ([38ca5a6](https://github.com/tuxpeople/bildergallerie/commit/38ca5a65959ab15430782932b1cef7820d96960c))
+* update image cgr.dev/chainguard/python to db6cb49 ([#85](https://github.com/tuxpeople/bildergallerie/issues/85)) ([d818366](https://github.com/tuxpeople/bildergallerie/commit/d81836618a24f79215d384afe136bb06c6b9ea7f))
+* update image cgr.dev/chainguard/python to ea8da0e ([#78](https://github.com/tuxpeople/bildergallerie/issues/78)) ([bfed92a](https://github.com/tuxpeople/bildergallerie/commit/bfed92a59122e06d17724745e885573c0f6872e1))
+
 ## [2.0.3](https://github.com/tuxpeople/bildergallerie/compare/v2.0.2...v2.0.3) (2026-12-09)
 
 
